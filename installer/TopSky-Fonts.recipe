@@ -1,0 +1,8 @@
+block TOPSKY-FONTS
+lines TopSky.dll TopSkySettingsLocal.txt
+Areas_Label_Font=Radar Areas
+Areas_Label_FontSize=14
+Maps_Font=Radar Sans
+end
+file TopSky-Fonts.dll Radar-Areas.ttf
+file TopSky-Fonts.dll Radar-Sans.ttf
