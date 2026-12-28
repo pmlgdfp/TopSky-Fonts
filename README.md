@@ -2,13 +2,15 @@
 
 The numbers of the areas grow with the zoom.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/TopSky-Fonts-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest) · [Manual in PDF](manual/TopSky-Fonts-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/TopSky-Fonts/total?label=downloads)
 
 ![TopSky Fonts](images/topsky-fonts.png)
 
 ## Install and use, in short
 
-1. Download [`TopSky-Fonts-Quick.exe`](download/TopSky-Fonts-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`TopSky-Fonts-Quick.exe`](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest/download/TopSky-Fonts-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. Change the zoom of the radar: the numbers of the areas follow it.
 
@@ -32,16 +34,16 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`TopSky-Fonts-Quick.exe`](download/TopSky-Fonts-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`TopSky-Fonts-Setup.exe`](download/TopSky-Fonts-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`TopSky-Fonts.zip`](download/TopSky-Fonts.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`TopSky-Fonts.dll`](download/TopSky-Fonts.dll?raw=true) | Only the plug-in. |
-| [`Radar-Areas.ttf`](download/Radar-Areas.ttf?raw=true) | The font of the numbers of the areas. |
-| [`Radar-Sans.ttf`](download/Radar-Sans.ttf?raw=true) | The font of the numbers of the map. |
+| [`TopSky-Fonts-Quick.exe`](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest/download/TopSky-Fonts-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`TopSky-Fonts-Setup.exe`](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest/download/TopSky-Fonts-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`TopSky-Fonts.zip`](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest/download/TopSky-Fonts.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`TopSky-Fonts.dll`](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest/download/TopSky-Fonts.dll) | Only the plug-in. |
+| [`Radar-Areas.ttf`](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest/download/Radar-Areas.ttf) | The font of the numbers of the areas. |
+| [`Radar-Sans.ttf`](https://github.com/pmlgdfp/TopSky-Fonts/releases/latest/download/Radar-Sans.ttf) | The font of the numbers of the map. |
 
 ### The quick way
 
